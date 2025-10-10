@@ -26,45 +26,6 @@ It is built using **React (frontend)**, **Spring Boot (backend)**, and **MySQL (
 
 ---
 
-## 📁 Project Structure
-
-### 🧠 Backend (Spring Boot)
-```
-
-choco_chill_backend/
-├── src/
-│   ├── main/
-│   │   ├── java/com/chocochill/pos/
-│   │   │   ├── controller/     # REST controllers (Product, Sale, Auth)
-│   │   │   ├── service/        # Business logic
-│   │   │   ├── model/          # JPA entities
-│   │   │   ├── repository/     # JPA repositories
-│   │   │   ├── security/       # JWT config & filters
-│   │   └── resources/
-│   │       ├── application.properties
-│   │       └── data.sql
-│   └── test/
-├── pom.xml
-
-```
-
-### 🌐 Frontend (React)
-```
-
-choco_chill_frontend/
-├── src/
-│   ├── components/        # UI components
-│   ├── pages/             # Page views (Home, Products, Sales, Login)
-│   ├── services/          # Axios API calls
-│   ├── context/           # Auth context (JWT)
-│   ├── App.js
-│   └── main.jsx
-├── package.json
-
-````
-
----
-
 ## ⚡ Features
 
 ✅ User authentication with JWT (Login & Protected routes)  
@@ -168,14 +129,6 @@ Frontend will start on 👉 **[http://localhost:5173](http://localhost:5173)** (
 
 ---
 
-## 🏁 License
-
-This project is open-source and available under the **MIT License**.
-
----
-
 ### 🎉 Thank You for Checking Out Choco Chill POS System!
-
-```
 
 ```
