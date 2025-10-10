@@ -24,16 +24,17 @@ It is built using **React (frontend)**, **Spring Boot (backend)**, and **MySQL (
 ## 📁 Project Structure
 
 ### 🧠 Backend (Spring Boot)
+
 ```bash
 choco_chill_backend/
 ├── src/
 │ ├── main/
 │ │ ├── java/com/chocochill/pos/
-│ │ │ ├── controller/ # REST controllers (Product, Sale, Auth)
-│ │ │ ├── service/ # Business logic
-│ │ │ ├── model/ # JPA entities
-│ │ │ ├── repository/ # JPA repositories
-│ │ │ ├── security/ # JWT config & filters
+│ │ │ ├── controller/ 
+│ │ │ ├── service/ 
+│ │ │ ├── model/ 
+│ │ │ ├── repository/
+│ │ │ ├── security/
 │ │ └── resources/
 │ │ ├── application.properties
 │ │ └── data.sql
@@ -43,16 +44,17 @@ choco_chill_backend/
 
 ### 🌐 Frontend (React)
 
-
+```bash
 choco_chill_frontend/
 ├── src/
-│ ├── components/ # UI components
-│ ├── pages/ # Page views (Home, Products, Sales, Login)
-│ ├── services/ # Axios API calls
-│ ├── context/ # Auth context (JWT)
+│ ├── components/
+│ ├── pages/
+│ ├── services/
+│ ├── context/
 │ ├── App.js
 │ └── main.jsx
 ├── package.json
+```
 
 ## ⚡ Features
 
