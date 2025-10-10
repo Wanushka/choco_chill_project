@@ -24,7 +24,7 @@ It is built using **React (frontend)**, **Spring Boot (backend)**, and **MySQL (
 ## 📁 Project Structure
 
 ### 🧠 Backend (Spring Boot)
-
+```bash
 choco_chill_backend/
 ├── src/
 │ ├── main/
@@ -39,7 +39,7 @@ choco_chill_backend/
 │ │ └── data.sql
 │ └── test/
 ├── pom.xml
-
+```
 
 ### 🌐 Frontend (React)
 
