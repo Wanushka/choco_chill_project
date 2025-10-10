@@ -1,10 +1,7 @@
-```markdown
 # 🍫 Choco Chill Project
 
 The **Choco Chill POS (Point of Sale) System** is a full-stack web application designed to manage product sales, inventory, and user authentication for a chocolate shop.  
 It is built using **React (frontend)**, **Spring Boot (backend)**, and **MySQL (database)**.
-
----
 
 ## 🧩 Tech Stack
 
@@ -24,8 +21,6 @@ It is built using **React (frontend)**, **Spring Boot (backend)**, and **MySQL (
 ### 🗄️ Database
 - MySQL
 
----
-
 ## ⚡ Features
 
 ✅ User authentication with JWT (Login & Protected routes)  
@@ -35,8 +30,6 @@ It is built using **React (frontend)**, **Spring Boot (backend)**, and **MySQL (
 ✅ Connects to MySQL database  
 ✅ Simple and responsive UI  
 
----
-
 ## 🛠️ Setup & Installation
 
 ### 1️⃣ Clone the repository
@@ -44,8 +37,6 @@ It is built using **React (frontend)**, **Spring Boot (backend)**, and **MySQL (
 git clone https://github.com/Wanushka/choco_chill_project.git
 cd choco_chill_project
 ````
-
----
 
 ### 2️⃣ Backend Setup (Spring Boot)
 
@@ -73,7 +64,6 @@ jwt.secret=your_secret_key
 
 Backend will start on 👉 **[http://localhost:8080](http://localhost:8080)**
 
----
 
 ### 3️⃣ Frontend Setup (React)
 
@@ -84,8 +74,6 @@ npm run dev
 ```
 
 Frontend will start on 👉 **[http://localhost:5173](http://localhost:5173)** (or similar port)
-
----
 
 ## 🔗 API Endpoints (Sample)
 
@@ -130,5 +118,3 @@ Frontend will start on 👉 **[http://localhost:5173](http://localhost:5173)** (
 ---
 
 ### 🎉 Thank You for Checking Out Choco Chill POS System!
-
-```
